@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXORA explores the future of artificial intelligence and human potential.">
+  <title>NEXORA | Beyond Human Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">NEXORA<span>.</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#technology">Technology</a>
+      <a href="#innovation">Innovation</a>
+    </nav>
+    <a href="#contact" class="nav-button">Explore More ↗</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE NEXT EVOLUTION OF HUMANITY</p>
+        <h1>BEYOND<br>HUMAN<br><span>LIMITS.</span></h1>
+        <p class="hero-description">Where artificial intelligence meets human potential. Discover a future powered by intelligent machines and limitless possibilities.</p>
+        <a href="#about" class="primary-button">Discover NEXORA ↗</a>
+      </div>
+      <div class="hero-visual">
+        <div class="orb-container">
+          <div class="orb"></div>
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+        </div>
+        <p class="visual-caption">01 / THE FUTURE IS NOW</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Redefining<br><span>Possibilities.</span></h2>
+      </div>
+      <div class="about-content">
+        <p>NEXORA represents the intersection of human creativity and artificial intelligence. We believe technology should not simply change the world. It should redefine what the world can become.</p>
+        <p>Through intelligent systems, advanced innovation and futuristic thinking, we explore opportunities beyond traditional boundaries.</p>
+      </div>
+    </section>
+
+    <section class="technology section" id="technology">
+      <div class="section-heading">
+        <p class="eyebrow">POWERING TOMORROW</p>
+        <h2>Technology Without<br><span>Boundaries.</span></h2>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <span class="card-number">01</span><div class="card-icon">✦</div>
+          <h3>Artificial Intelligence</h3>
+          <p>Intelligent systems that learn, adapt and transform the way humans interact with technology.</p>
+          <a href="#innovation">Explore ↗</a>
+        </article>
+        <article class="tech-card">
+          <span class="card-number">02</span><div class="card-icon">◈</div>
+          <h3>Advanced Robotics</h3>
+          <p>Building intelligent machines that expand human capabilities and create new possibilities.</p>
+          <a href="#innovation">Explore ↗</a>
+        </article>
+        <article class="tech-card">
+          <span class="card-number">03</span><div class="card-icon">⌘</div>
+          <h3>Future Computing</h3>
+          <p>Exploring next-generation computing systems designed for a smarter and faster world.</p>
+          <a href="#innovation">Explore ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="innovation section" id="innovation">
+      <div class="innovation-content">
+        <p class="eyebrow">THINK BEYOND TODAY</p>
+        <h2>The Future<br>Is <span>Infinite.</span></h2>
+        <p>Innovation begins when we stop accepting limitations. At NEXORA, we imagine a world where technology creates opportunities that once seemed impossible.</p>
+        <a href="#contact" class="primary-button">Be Part of the Future ↗</a>
+      </div>
+      <div class="innovation-visual">
+        <div class="innovation-circle"><div class="inner-circle"></div></div>
+        <span>INNOVATE / CREATE / EVOLVE</span>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">YOUR FUTURE STARTS HERE</p>
+      <h2>Ready to Go<br><span>Beyond?</span></h2>
+      <p class="contact-intro">Have a question or an idea? Send NEXORA a message.</p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" minlength="2" maxlength="80" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" maxlength="120" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" minlength="3" maxlength="120" placeholder="What is this about?" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" minlength="10" maxlength="2000" placeholder="Write your message..." required></textarea>
+        </div>
+        <button class="primary-button submit-button" id="submitButton" type="submit">Send Message ↗</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">NEXORA<span>.</span></a>
+    <p id="footerText">© 2026 NEXORA. Exploring the future.</p>
+    <a href="#home">Back to Top ↑</a>
+  </footer>
+</body>
+</html>

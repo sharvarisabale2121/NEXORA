@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXORA | Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <h2>NEXORA</h2>
+        <p>ADMIN PANEL</p>
+
+        <nav>
+          <a href="#" class="active">Dashboard</a>
+          <a href="#messages">Messages</a>
+          <a href="/">Main Website</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header>
+          <div>
+            <h1>Dashboard</h1>
+            <p>Welcome to NEXORA administration.</p>
+          </div>
+
+          <button onclick="loadContacts()">Refresh</button>
+        </header>
+
+        <section class="stats">
+          <div class="card">
+            <h3>Total Messages</h3>
+            <h1 id="totalMessages">0</h1>
+          </div>
+        </section>
+
+        <section class="messages" id="messages">
+          <h2>Contact Submissions</h2>
+
+          <div id="contactList">Loading messages...</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
