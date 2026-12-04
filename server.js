@@ -37,7 +37,16 @@ app.use(
 );
 
 app.use(express.json({ limit: "10kb" }));
-
+// Protect admin dashboard and contact data in production
+if (process.env.NODE_ENV === "production") {
+  app.use((req, res, next) => {
+    if (req.path.startsWith("/admin") || req.path.startsWith("/api/contacts")) {
+      return res.sendStatus(404);
+    }
+    next();
+  });
+}
+app.use(express.static("public"));
 // Contact form rate limiter
 const contactLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,

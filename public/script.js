@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://192.168.1.8:5000";
+const API_BASE_URL = "";
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 const navItems = document.querySelectorAll(".nav-links a");
