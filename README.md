@@ -1,5 +1,25 @@
 # NEXORA – Full-stack website
+# NEXORA – Beyond Human Limits
 
+🚀 **Live Website:** https://nexora-yze1.onrender.com
+
+NEXORA is a futuristic technology website exploring Artificial Intelligence, Advanced Robotics and Future Computing.
+
+## Features
+- Futuristic responsive landing page
+- Contact form
+- Node.js and Express.js backend
+- MongoDB database integration
+- Secure production admin routes
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- 
 ## Project structure
 
 - `public/` – frontend HTML, CSS and JavaScript
