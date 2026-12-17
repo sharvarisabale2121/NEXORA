@@ -1,4 +1,3 @@
-# NEXORA – Full-stack website
 # NEXORA – Beyond Human Limits
 
 🚀 **Live Website:** https://nexora-yze1.onrender.com
